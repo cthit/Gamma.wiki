@@ -1,12 +1,18 @@
 User is a model that has the following properties:
 
+## Data needed an explanation
+
 * CID
+
 Chalmers ID, an unique identifier across Chalmers. Cid is the unique Id in the Users table. 
 
+
 * GDPR
+
 If true, then the user has gone through a GDPR education and is allowed to handle user data. 
 
-Standard self explanatory data
+
+## Standard self explanatory data
 * First Name
 * Last Name 
 * Nick
