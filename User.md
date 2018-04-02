@@ -1,6 +1,6 @@
 User is a model that has the following properties:
 
-## Data needed an explanation
+## Data that needs an explantion
 
 * CID
 
