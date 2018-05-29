@@ -17,6 +17,7 @@ If true, then the user has gone through a GDPR education and is allowed to handl
 * **Last Name**
 * **Nick**
 * **Created**
+* **Updated**
 * **Email**
 * **Mobile number**
 * **Preferred Language**
