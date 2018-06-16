@@ -16,4 +16,5 @@ These folders can be seen in use-cases and common. If a view for example is used
 * [[Reducers]]
 * [[Actions]]
 
-
+### When to use states, and when to use stateless
+States should only be used in [[Use-cases]] and [[Views]]. Stateless should be used for [[Elements]]. [[Containers]] have their own [[Redux]] specific declaration. 
