@@ -1,0 +1,1 @@
+Element, which also can be called a presentational component, is a dumb component who only displays the data which it gets from props. It can only call functions provided in props, but it should never define their own functions. Elements should always be stateless. An element should never contain another element. 
