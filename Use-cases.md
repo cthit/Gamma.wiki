@@ -1,0 +1,1 @@
+A use-case is for example Login, Home or Settings. Gamma switches between these use-cases throughout the website. There's never more than one active use-case. It may contain multiple containers, views and elements in a logical manner.
