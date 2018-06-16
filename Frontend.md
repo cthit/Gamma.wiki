@@ -1,21 +1,21 @@
 The frontend is using the following technologies:
 
-## ReactJS
+## [[ReactJS]]
 
 The main framework used in Gamma.
 
-## Redux
+## [[Redux]]
 
 A predictable state container. 
 
-## Styled-components
+## [[Styled-components]]
 
 CSS in JS.
 
-## React-router-dom
+## [[React-router-dom]]
 
 DOM bindings for [React Router](https://github.com/ReactTraining/react-router/tree/master/packages/react-router)
 
-## Create-react-app
+## [[Create-react-app]]
 
 Create React apps with no build configuration.
