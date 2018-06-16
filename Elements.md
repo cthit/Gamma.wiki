@@ -19,7 +19,7 @@ const FooterContainer = styled.div`
 `;
 ```
 
-```javscript
+```javascript
 export const Footer = () => (); 
 ```
 is actually a function, but thanks to ES2015 arrow functions and ReactJS 14, we can write the above syntax. The first () is the parameters, and the second what to return. 
