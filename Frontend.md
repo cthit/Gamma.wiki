@@ -16,6 +16,6 @@ CSS in JS.
 
 DOM bindings for [React Router](https://github.com/ReactTraining/react-router/tree/master/packages/react-router)
 
-* Create react-app
+* Create-react-app
 
 Create React apps with no build configuration.
