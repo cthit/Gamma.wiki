@@ -1,1 +1,1 @@
-A view may contain other views, as opposed to element. A view can also contain multiple elements. A view may have a state and functions, but either of this should rarely be used. If you need for example a formatter, make the container format the text instead. 
+A view may contain other views, as opposed to element. A view can also contain multiple elements. A view may have a state and functions, but either of this should rarely be used. If you need for example a formatter, make the container format the text instead. A view should not contain a [[Screen]].
