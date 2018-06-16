@@ -8,7 +8,7 @@
     * [[Views]]
     * [[Elements]]
     * [[Use-cases]]
-    * [[Screen]]
+    * [[Screens]]
     * [[Common]]
   * [[Redux]]
     * [[Reducers]]
