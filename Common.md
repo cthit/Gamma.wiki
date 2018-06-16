@@ -1,0 +1,1 @@
+Contains elements, views etc that is used by more than one use-case. Instead of copying code from one use-case to another, put the desired code in common and let the two use-cases use the same code. 
