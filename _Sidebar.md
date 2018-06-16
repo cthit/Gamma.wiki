@@ -1,7 +1,7 @@
 # Table of Contents
 * [[Home]]
 * Theory
-  * [[How-authentication-works-within-IT]]
+  * [[How authentication works within IT]]
 * [[Database layout]]
   * [[User]]
   * [[Group]]
@@ -25,4 +25,4 @@
 * [[Docker]]
 * [[Workflow]]
   * [[Github]]
-  * [[Git-flow]]
+  * [[Git flow]]
