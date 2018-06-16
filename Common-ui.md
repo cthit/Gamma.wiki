@@ -1,0 +1,1 @@
+Has a lot of commonly used [[styled-components]]. If something is used in two places or more, it should be placed here. 
