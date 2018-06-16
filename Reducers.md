@@ -1,0 +1,1 @@
+Reducers specify how the applications's state changes in response to actions sent to the store. Reducers should only be used in use-cases, since reducers explain the data used in a use-case. A reducer for a use-case may be split into multiple files, but there should always be a reducer containing all reducers in a index.js file inside the reducers folder. 
