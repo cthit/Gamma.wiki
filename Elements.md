@@ -24,6 +24,6 @@ export const Footer = () => ();
 ```
 is actually a function, but thanks to ES2015 arrow functions and ReactJS 14, we can write the above syntax. The first () is the parameters, and the second what to return. 
 
-Note how we define specific css code inside the element instead of a seperate styles.js file which often used by [[Use-cases]] and [[Views]]. Of course we can still used styling from the [[Common-ui]] as normally. Though if we have another element that needs to have it's text-aligned center (which is very probable), you should define it in [[Common-ui]] instead.
+Note how we define specific css code inside the element instead of a seperate styles.js file which often used by [[Use-cases]], [[Screens]] and [[Views]]. Of course we can still used styling from the [[Common-ui]] as normally. Though if we have another element that needs to have it's text-aligned center (which is very probable), you should define it in [[Common-ui]] instead.
 
 Elements should use the .jsx filetype instead of .js. This should be an indicator that the file in question is an element. 
