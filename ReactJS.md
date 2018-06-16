@@ -11,6 +11,7 @@ These folders can be seen in use-cases and common. If a view for example is used
 * [[Containers]]
 * [[Views]]
 * [[Elements]]
+* [[Screens]]
 
 #### Redux specific: 
 * [[Reducers]]
