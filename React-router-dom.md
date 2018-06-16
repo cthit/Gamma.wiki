@@ -5,4 +5,4 @@ React-router-dom is DOM bindings for React Router
 React Router is navigational components. It handles when something should render basically. 
 
 ## Usage
-[[Routes]] is used to declare one [[Use-cases|Use-case]]. [[NavLink]] is used instead of the `<a></a>' tag. 
+[[Routes|Route]] is used to declare one [[Use-case|Use-cases]]. [[NavLinks|NavLink]] is used instead of the `<a></a>' tag. 
