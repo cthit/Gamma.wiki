@@ -18,6 +18,8 @@
   * [[Styled-components]]
     * [[Common-ui]]
   * [[React-router-dom]]
+    * [[Route]]
+    * [[NavLink]]
   * [[Create-react-app]]
   * [[Yarn]]
     * [[Add new package]]
