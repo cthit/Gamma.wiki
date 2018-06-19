@@ -35,4 +35,5 @@ A card is something that comes from Material Design. It's basically content that
 ```
 
 This will give the following result: 
+
 ![Card](https://i.imgur.com/xQfM47T.png)
