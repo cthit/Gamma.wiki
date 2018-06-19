@@ -4,6 +4,7 @@
   * [[How authentication works within IT]]
 * [[Frontend]]
   * [[Design]]
+    * [[Card]]
   * [[ReactJS]]
     * [[Containers]]
     * [[Views]]
