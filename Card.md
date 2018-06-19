@@ -36,7 +36,7 @@ A GammaCard, which is what you will be using for the most part has three sub
 
 This will give the following result: 
 
-![Card](https://i.imgur.com/xQfM47T.png)
+![Card](https://i.imgur.com/b6u81U5.png)
 
 ## All functions GammaCard has
 
