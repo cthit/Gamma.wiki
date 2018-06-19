@@ -1,0 +1,3 @@
+JPA is a interface specification that describes the management of relation data in Java. Spring has a implementation of JPA called Spring Data JPA which is used in Gamma. Springs version support CRUD operations as well as the convenient execution of database queries. 
+
+JPA is very handy when you don't want to write SQL queries to either get data or set it. Spring Data JPA handles the communication between Java and the database, which in this case is [[Postgres]]. 
