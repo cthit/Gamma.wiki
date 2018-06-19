@@ -3,6 +3,7 @@
 * Theory
   * [[How authentication works within IT]]
 * [[Frontend]]
+  * [[Design]]
   * [[ReactJS]]
     * [[Containers]]
     * [[Views]]
