@@ -24,6 +24,7 @@
   * [[Yarn]]
     * [[Add new package]]
 * [[Backend]]
+  * [[Why Java?]]
   * [[Database layout]]
     * [[User]]
     * [[Group]]
