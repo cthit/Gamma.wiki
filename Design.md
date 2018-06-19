@@ -8,15 +8,15 @@ The following image shows the main navigation of Gamma. The nav drawer gets hidd
 ![Main navigation](https://i.imgur.com/exLfzCq.png)
 
 ## Content
-Other than the header and nav drawer, there's the content area. You should always work with cards. If a screen only has one card, it should be centralised. The following is an example of what to do, and what not to do.
+Other than the header and nav drawer, there's the content area. You should always work with [[cards|Card]]. If a screen only has one [[Card]], it should be centralised. The following is an example of what to do, and what not to do.
 
 ### What to do
-Here you can see a single card centralised in the content. Note that it is centralised relative to the content container, not to the screen. Note that the content inside the card also only has one textfield. Because of this, the textfield is also centralised. 
+Here you can see a single [[Card]] centralised in the content. Note that it is centralised relative to the content container, not to the screen. Note that the content inside the [[Card]] also only has one textfield. Because of this, the textfield is also centralised. 
 
 ![Card center on screen](https://i.imgur.com/wPHufYZ.png) 
 
 ### What to not do
 
-Here you can see two problems: First, there's no card. Secondly, since there should be a card, it should also be centralised. 
+Here you can see two problems: First, there's no [[Card]]. Secondly, since there should be a [[Card]], it should also be centralised. 
 
 ![Some stuff in the corner, not good](https://i.imgur.com/kD6WcxW.png)
