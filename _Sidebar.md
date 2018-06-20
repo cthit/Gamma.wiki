@@ -23,6 +23,7 @@
   * [[Create-react-app]]
   * [[Yarn]]
     * [[Add new package]]
+  * [[Manually redirecting]]
 * [[Backend]]
   * [[Why Java?]]
   * [[Database layout]]
