@@ -1,0 +1,1 @@
+A service specifies what functions should be usable on one type of [[Entity]]. A service may only define functions from one [[Repository]].
