@@ -1,0 +1,1 @@
+The backend is built using [[Java|Why Java?]] and [[Spring]]. We use [[Postgres]] as the database. 
