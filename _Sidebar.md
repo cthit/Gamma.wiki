@@ -39,7 +39,7 @@
     * [[JUnit]]
     * [[H2]]
   * [[OAuth2]]
-  * [[REST API]]
+  * [[Endpoints]]
   * [[Scenarios]]
     * [[Creating an account]]
     * [[Logging in]]
