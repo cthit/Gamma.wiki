@@ -5,6 +5,7 @@
 * [[Frontend]]
   * [[Design]]
     * [[Card]]
+    * [[Gamma Toast]]
   * [[ReactJS]]
     * [[Containers]]
     * [[Views]]
