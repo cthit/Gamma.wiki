@@ -1,1 +1,1 @@
-A controller receives HTTP requests and calls to one or more service to retrieve or set data. Note that a controller should never talk directly to a repository. 
+A controller receives HTTP requests and calls to one or more [[Service]] to retrieve or set data. Note that a controller should never talk directly to a [[Repository]]. 
