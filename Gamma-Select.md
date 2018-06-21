@@ -11,45 +11,45 @@ GammaSelect has the following props, bold are required props:
 ## Examples
 
 ```html
-<IcecreamFlavorSelect
-    onChange={value => {
-    console.log(value);
-    }}
-    upperLabel="Favorite Icecream flavor"
-    lowerLabel="Choose the best flavor"
-    valueToTextMap={{
-    chocolate: "Chocolate",
-    vanilla: "Vanilla",
-    strawberry: "Strawberry"
-    }}
-    allowToChooseNone
-/>
+    <IcecreamFlavorSelect
+      onChange={value => {
+        console.log(value);
+      }}
+      upperLabel="Favorite Icecream flavor"
+      lowerLabel="Choose the best flavor"
+      valueToTextMap={{
+        chocolate: "Chocolate",
+        vanilla: "Vanilla",
+        strawberry: "Strawberry"
+      }}
+      allowToChooseNone
+    />
 
-<IcecreamFlavorSelect
-    onChange={value => {
-    console.log(value);
-    }}
-    lowerLabel="Choose the best flavor"
-    valueToTextMap={{
-    chocolate: "Chocolate",
-    vanilla: "Vanilla",
-    strawberry: "Strawberry"
-    }}
-    startValue="vanilla"
-/>
+    <IcecreamFlavorSelect
+      onChange={value => {
+        console.log(value);
+      }}
+      lowerLabel="Choose the best flavor"
+      valueToTextMap={{
+        chocolate: "Chocolate",
+        vanilla: "Vanilla",
+        strawberry: "Strawberry"
+      }}
+      startValue="vanilla"
+    />
 
-<IcecreamFlavorSelect
-    onChange={value => {
-    console.log(value);
-    }}
-    upperLabel="Favorite Icecream flavor"
-    valueToTextMap={{
-    chocolate: "Chocolate",
-    vanilla: "Vanilla",
-    strawberry: "Strawberry"
-    }}
-    disabled
-/> 
+    <IcecreamFlavorSelect
+      onChange={value => {
+        console.log(value);
+      }}
+      upperLabel="Favorite Icecream flavor"
+      valueToTextMap={{
+        chocolate: "Chocolate",
+        vanilla: "Vanilla",
+        strawberry: "Strawberry"
+      }}
+      disabled
+    /> 
 ```
 
 ![](https://i.imgur.com/Ihz9dAm.png)
