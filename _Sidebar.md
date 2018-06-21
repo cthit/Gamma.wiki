@@ -13,6 +13,7 @@
     * [[Gamma Icon Button]]
     * [[Gamma Select]]
     * [[Gamma Menu]]
+    * [[Gamma Radio Button Group]]
   * [[ReactJS]]
     * [[Containers]]
     * [[Views]]
