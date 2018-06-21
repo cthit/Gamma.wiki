@@ -1,10 +1,14 @@
 GammaRadioButtonGroup has the following props, bold are required props:
 
+* **
 
 ## Examples
 
 ```html
 <GammaRadioButtonGroup
+  onChange={value => {
+    console.log(value);
+  }}
   startValue="5000"
   upperLabel="Upperlabel"
   lowerLabel="Lowerlabel"
