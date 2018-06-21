@@ -7,3 +7,49 @@ GammaSelect has the following props, bold are required props:
 * `upperLabel`: A string which is shown on the top of the select.
 * `lowerLabel`: A string which is shown on the bottom of the select. 
 * `startValue`: The `startValue` which the select pre selects, note that the `startValue` must exist in `valueToTextMap`. 
+
+## Examples
+
+```html
+<IcecreamFlavorSelect
+    onChange={value => {
+    console.log(value);
+    }}
+    upperLabel="Favorite Icecream flavor"
+    lowerLabel="Choose the best flavor"
+    valueToTextMap={{
+    chocolate: "Chocolate",
+    vanilla: "Vanilla",
+    strawberry: "Strawberry"
+    }}
+    allowToChooseNone
+/>
+
+<IcecreamFlavorSelect
+    onChange={value => {
+    console.log(value);
+    }}
+    lowerLabel="Choose the best flavor"
+    valueToTextMap={{
+    chocolate: "Chocolate",
+    vanilla: "Vanilla",
+    strawberry: "Strawberry"
+    }}
+    startValue="vanilla"
+/>
+
+<IcecreamFlavorSelect
+    onChange={value => {
+    console.log(value);
+    }}
+    upperLabel="Favorite Icecream flavor"
+    valueToTextMap={{
+    chocolate: "Chocolate",
+    vanilla: "Vanilla",
+    strawberry: "Strawberry"
+    }}
+    disabled
+/> 
+```
+
+![](https://i.imgur.com/Ihz9dAm.png)
