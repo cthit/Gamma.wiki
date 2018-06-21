@@ -9,7 +9,10 @@ A GammaTextField has the following props, bold are required props:
 * `validate`: A function which must return a boolean. If you return false, the error look and feel will be activated for the text field. Its first and only parameter is the new value
 * `promptText`: Prompt text for the text field. 
 * `maxLength`: Text field will not have more characters than what `maxLength` is set to. 
-* `lowerLabelReflectLength`: If true, the `lowerLabel` will be set automatically in this fashion: `currentSize/maxLength`
+* `lowerLabelReflectLength`: If true, the `lowerLabel` will be set automatically in this fashion: 
+`currentSize/maxLength`
+
+## Example
 
 ```html
 <GammaTextField
