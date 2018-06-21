@@ -1,6 +1,9 @@
 GammaRadioButtonGroup has the following props, bold are required props:
 
-* **
+* **onChange**: This function will call when a new radio button has been selected. The first and only parameter is the value of the latest selected radio button. 
+* **radioButtonMap**: This map has multiple properties. Every property is a radio button, the key is the value. The object for a radiobutton can have a label, primary, secondary and disabled. 
+* upperLabel: Sort of a header on top of all radio buttons.
+* lowerLabel: Sort of bottom label under all radio buttons.
 
 ## Examples
 
