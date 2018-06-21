@@ -48,13 +48,15 @@ This will give the following result:
     <GammaCardHeaderImage src="/digit18.png" />
     <GammaCardTitle>Skriv in information</GammaCardTitle>
     <GammaCardMenuContainer>
-      <GammaCardMenu>
-        <MenuItem>Some Action</MenuItem>
-        <MenuItem>Another Action</MenuItem>
-        <MenuDivider />
-        <MenuItem disabled>Disabled Action</MenuItem>
-        <MenuItem>Yet another action</MenuItem>
-      </GammaCardMenu>
+      <GammaMenu
+        onClick={value => {
+          console.log(value);
+        }}
+        valueToTextMap={{
+          value1: "TeXt1",
+          value2: "Teeeeext2"
+        }}
+      />
     </GammaCardMenuContainer>
     <GammaCardSubTitle>
       Detta för att skapa ditt IT-konto
