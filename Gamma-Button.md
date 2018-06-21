@@ -1,11 +1,11 @@
 A GammaButton has the following props, bold is a required prop:
 
-* **onClick**: The onClick listener, gets called when the button is pressed. 
-* **text**: The text on the button.
-* primary: Gives the button a primary color scheme.
-* secondary: Gives the button a secondary color scheme.
-* raised: Switches the colors of the background and text color. Also gives the button a 'paper' effect. 
-* disabled: Disabled the button. If you press a disabled button, there won't be any effect nor will onClick be called.
+* **`onClick`**: The onClick listener, gets called when the button is pressed. 
+* **`text`**: The text on the button.
+* `primary`: Gives the button a primary color scheme.
+* `secondary`: Gives the button a secondary color scheme.
+* `raised`: Switches the colors of the background and text color. Also gives the button a 'paper' effect. 
+* `disabled`: Disabled the button. If you press a disabled button, there won't be any effect nor will onClick be called.
 
 ```html
 <GammaButton
