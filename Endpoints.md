@@ -9,9 +9,3 @@
 | **Error Response**   	|   	|
 | **Sample Request**   	|   	|
 | **Notes**            	|   	|
-
-## Users
-
-## Groups 
-
-## Whitelist
