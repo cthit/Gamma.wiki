@@ -10,5 +10,5 @@
 | **URL**              | `/users`                                                                                                                                                                          |
 | **Method**           | **POST**                                                                                                                                                                          |
 | **URL Parameters**   | None                                                                                                                                                                              |
-| **Data Params**      | <code> {   code: "AEBJKIWL",   password: "password123",   nick: "Portals",   firstName: "Sven",   lastName: "Svensson",   "userAgreement": true,   acceptanceYear: 2018 } </code> |
+| **Data Params**      | <code> {   code: "AEBJKIWL", whitelist: {cid:"abcde"},  password: "password123",   nick: "Portals",   firstName: "Sven",   lastName: "Svensson",   "userAgreement": true,   acceptanceYear: 2018 } </code> |
 | **Success Response** | **Code:** 200                                                                                                                           |
