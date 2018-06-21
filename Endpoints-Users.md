@@ -11,4 +11,4 @@
 | **Method**           | **POST**                                                                                                                                                                          |
 | **URL Parameters**   | None                                                                                                                                                                              |
 | **Data Params**      | <code> {   code: "AEBJKIWL",   password: "password123",   nick: "Portals",   firstName: "Sven",   lastName: "Svensson",   "userAgreement": true,   acceptanceYear: 2018 } </code> |
-| **Success Response** | **Code:** 200  **Content:** `[{"nick": "Portals"....}]`                                                                                                                           |
+| **Success Response** | **Code:** 200                                                                                                                           |
