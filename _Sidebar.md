@@ -12,6 +12,7 @@
     * [[Gamma FAB Button]]
     * [[Gamma Icon Button]]
     * [[Gamma Select]]
+    * [[Gamma Menu]]
   * [[ReactJS]]
     * [[Containers]]
     * [[Views]]
