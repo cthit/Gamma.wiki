@@ -50,6 +50,7 @@
     * [[H2]]
   * [[OAuth2]]
   * [[Endpoints]]
+    * [[Endpoints Users]]
   * [[Scenarios]]
     * [[Creating an account]]
     * [[Logging in]]
