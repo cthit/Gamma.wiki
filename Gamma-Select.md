@@ -50,7 +50,9 @@ GammaSelect has the following props, bold are required props:
       }}
       disabled
     /> 
- 
+```
+
+```javascript
     const IcecreamFlavorSelect = styled(GammaSelect)`
       width: 500px;
     `;
