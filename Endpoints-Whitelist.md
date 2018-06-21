@@ -1,6 +1,13 @@
 | **Title**            | Send cid for activation code |
 |----------------------|------------------------------|
-| **URL**              | `/activate_cid`              |
+| **URL**              | `/whitelist/activate_cid`    |
 | **Method**           | **POST**                     |
 | **Data Params**      | `{"cid": "abcdef"}`          |
 | **Success Response** | **Code:** 200                |
+
+| **Title**            | Add cid to whitelist |
+|----------------------|----------------------|
+| **URL**              | `/whitelist`         |
+| **Method**           | **POST**             |
+| **Data Params**      | `{"cid": "abcdef"}`  |
+| **Success Response** | **Code:** 200        |
