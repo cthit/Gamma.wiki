@@ -1,4 +1,4 @@
-Checkbox has the following props, bold are required props:
+`GammaCheckbox` has the following props, bold are required props:
 
 * **`onChange`**: Gets called when the checkbox is clicked. The first and only paramter is if the checkbox is checked or not. 
 * **`label`**: A label next to the checkbox describing what the checkbox actually means.
