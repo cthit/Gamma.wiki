@@ -1,4 +1,4 @@
-A GammaTextField has the following props, bold are required props:
+A `GammaTextField` has the following props, bold are required props:
 
 * **`onChange`**: Called when the text fields value changes. The first and only parameter is the new value. 
 * `startValue`: A string which sets the start value for the text field.
