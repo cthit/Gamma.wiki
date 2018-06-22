@@ -1,4 +1,4 @@
-GammaRadioButtonGroup has the following props, bold are required props:
+`GammaRadioButtonGroup` has the following props, bold are required props:
 
 * **onChange**: This function will call when a new radio button has been selected. The first and only parameter is the value of the latest selected radio button. 
 * **radioButtonMap**: This map has multiple properties. Every property is a radio button, the key is the value. The object for a radiobutton can have a label, primary, secondary and disabled. 
@@ -34,6 +34,9 @@ GammaRadioButtonGroup has the following props, bold are required props:
   }}
 />
 ```
+
+Note that the divider thing isn't showed when using `GammaRadioButtonGroup`.
+
 
 ![](https://i.imgur.com/JjnrVl7.png)
 
