@@ -1,4 +1,4 @@
-GammaSelect has the following props, bold are required props:
+`GammaSelect` has the following props, bold are required props:
 
 * **`onChange`**: Gets called when a new selection has been made. The first and only parameter is the new value.
 * **`valueToTextMap`**: A simple object with value: text pairs. See example below to understand more clearly. Text is what the users see, value is what the programmer actually uses. 
