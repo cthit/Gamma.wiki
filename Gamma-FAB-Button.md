@@ -1,4 +1,4 @@
-GammaFABButton has the following props, bold props are required:
+`GammaFABButton` has the following props, bold props are required:
 
 * **`onClick`**: This function will be called when the button is pressed.
 * **`children`**: This must be one icon of some sort. @material-ui/icons. 
