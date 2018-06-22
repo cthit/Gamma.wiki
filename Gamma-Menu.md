@@ -1,4 +1,4 @@
-GammaMenu has the following props, bold are required props:
+`GammaMenu` has the following props, bold are required props:
 
 * **onClick**: This function will be called when an item inside the menu is called. The first and only parameter is the value of the item clicked.
 * **valueToTextMap**: A simple object with value: text pairs. See example below to understand more clearly. Text is what the users see, value is what the programmer actually uses.
