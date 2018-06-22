@@ -1,4 +1,4 @@
-A GammaButton has the following props, bold is a required prop:
+A `GammaButton` has the following props, bold is a required prop:
 
 * **`onClick`**: The onClick listener, gets called when the button is pressed. 
 * **`text`**: The text on the button.
