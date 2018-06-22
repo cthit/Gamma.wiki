@@ -1,4 +1,4 @@
-GammaIconButton has the following props, bold are required:
+`GammaIconButton` has the following props, bold are required:
 
 * **`onClick`**: This function will be called when the button is pressed.
 * **`children`**: Must contain one icon. Preferable from @material-ui/icons. 
