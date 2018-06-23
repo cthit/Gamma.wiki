@@ -7,7 +7,7 @@
 
 | **Title**            | Add cid to whitelist |
 |----------------------|----------------------|
-| **URL**              | `/whitelist`         |
+| **URL**              | `/whitelist/add`         |
 | **Method**           | **POST**             |
 | **Data Params**      | `{"cid": "abcdef"}`  |
 | **Success Response** | **Code:** 200        |
