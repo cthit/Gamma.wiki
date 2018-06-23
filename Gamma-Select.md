@@ -7,6 +7,7 @@
 * `upperLabel`: A string which is shown on the top of the select.
 * `lowerLabel`: A string which is shown on the bottom of the select. 
 * `startValue`: The `startValue` which the select pre selects, note that the `startValue` must exist in `valueToTextMap`. 
+* `reverse`: If true, then the list of items will be reversed. 
 
 ## Examples
 
