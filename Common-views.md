@@ -1,0 +1,1 @@
+Shared [[views]] inside a [[Use-case]]. 
