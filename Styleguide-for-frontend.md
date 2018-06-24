@@ -113,29 +113,29 @@ Gamma
 ```
 
 # `index.js`
-`index.js` should point to the container. If there isn't a container, it should point to the main file. E.g. `Search.view.jsx`. If there is however a `Search.view.container.jsx`, index.js should point to that instead. Here's an example on how the "pointing" works: 
+`index.js` should point to the [[container|Containers]]. If there isn't a [[container|Containers]], it should point to the main file. E.g. `Search.view.jsx`. If there is however a `Search.view.container.jsx`, index.js should point to that instead. Here's an example on how the "pointing" works: 
 
 ```javascript
 export {default} from "./Search.view.container.jsx";
 ```
 
 ## Use-cases
-A _use-case_ can be easiest explained with an example. Let us say that `Users` is a _use-case_. This _use-case_ can do two different things, it can either show all the users or it can show one user in detail. These two scenarios are called _screens_. Only one _screen_ can be active at a time. 
+A [[use-case|Use-cases]] can be easiest explained with an example. Let us say that `Users` is a [[use-case|Use-cases]]. This [[use-case|Use-cases]] can do two different things, it can either show all the users or it can show one user in detail. These two scenarios are called [[screens|Screens]]. Only one [[screen|Screens]] can be active at a time. 
 
-A _use-case_ should be a base-url, e.g. "/users" or "/create-account". The next part of the url, e.g. "/users/show" or "/users/portals" is a screen.  
+A [[use-case|Use-cases]] should be a base-url, e.g. "/users" or "/create-account". The next part of the url, e.g. "/users/show" or "/users/portals" is a [[screen|Screens]].  
 
 ### Screens
 
-Now these _screens_, `ShowUsers` and `UserDetails`, can have multiple _views_ and _elements_. They can either share them, either within the _use-case_ folder as _common-views_ or from the _common_ folder (common/views). If the _view_ is only applicable from the _use-case_, they should be inside _common-view_. Same thing applies to _elements_. Each _screen_ may of course have their own _views_ and _elements_. And the _screens_ _views_ may in their turn have an _elements_ folder.   
+Now these [[screens|Screens]], `ShowUsers` and `UserDetails`, can have multiple [[views|Views]] and [[elements|Elements]]. They can either share them, either within the [[use-case|Use-cases]] folder as [[common-views|Common views]] or from the [[Common]] folder (common/views). If the [[view|Views]] is only applicable from the [[use-case|Use-cases]], they should be inside [[common-view|Common views]]. Same thing applies to [[elements|Elements]]. Each [[screen|Screens]] may of course have their own [[views|Views]] and [[elements|Elements]]. And the [[screens|Screens]] [[views|Views]] may in their turn have an [[elements|Elements]] folder.   
 
 ## Common
 Now _common_ have either [[Views]], [[Elements]], [[Formatters]] or [[Utils]]. These things should be usable by anything. 
 
 ## Common-ui
-_Common-ui_ has two different subfolders, _text_ and _layout_. Styling should be done within the different elements, views etc. 
+[[Common-ui]] has two different subfolders, _text_ and _layout_. Styling should be done within the different elements, views etc. 
 
 # Class vs stateless
-[[Use-cases]], [[Screens]] and [[Views]] can be a class. [[Elements]] may absolutely not be a class. They should always be stateless. 
+[[Use-cases]], [[screens|Screens]] and [[views|Views]] can be a class. [[Elements]] may absolutely not be a class. They should always be stateless. 
 
 # Methods
 
