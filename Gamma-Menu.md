@@ -6,14 +6,15 @@
 ## Examples
 
 ```html
-    <GammaMenu
-      onClick={value => {
-        console.log(value + " has been selected");
-      }}
-      valueToTextMap={{
-        first_option: "First option",
-        second_option: "Second option"
-      }}
+          <GammaMenu
+            onClick={value => {
+              console.log(value + " has been selected");
+            }}
+            valueToTextMap={{
+              first_option: "First option",
+              second_option: "Second option"
+            }}
+          />
 ```
 ### Before clicking the button
 
