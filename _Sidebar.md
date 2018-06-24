@@ -15,6 +15,7 @@
     * [[Gamma Menu]]
     * [[Gamma Radio Button Group]]
     * [[Gamma Switch]]
+    * [[Gamma Stepper]]
   * [[ReactJS]]
     * [[Containers]]
     * [[Views]]
