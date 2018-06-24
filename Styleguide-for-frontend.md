@@ -47,8 +47,6 @@ Make sure you understand [[Containers]], [[Use-cases]], [[Screens]], [[Views]] a
 ### Full file structure example
 
 ```
-
-Gamma
 ├── common
 │   ├── elements
 │   │   └── button
@@ -87,28 +85,33 @@ Gamma
         │       ├── User.view.container.jsx
         │       ├── User.view.jsx
         │       └── User.view.styles.jsx
-        └── screens
-            ├── show-users
-            │   ├── index.js
-            │   ├── ShowUsers.screen.container.jsx
-            │   ├── ShowUsers.screen.jsx
-            │   ├── ShowUsers.screen.styles.jsx
-            │   └── views
-            │       └── search
-            │           ├── elements
-            │           │   └── search-field
-            │           │       ├── index.js
-            │           │       ├── SearchField.element.jsx
-            │           │       └── SearchField.element.styles.jsx
-            │           ├── index.js
-            │           ├── Search.view.container.jsx
-            │           ├── Search.view.jsx
-            │           └── Search.view.styles.jsx
-            └── user-details
-                ├── index.js
-                ├── UserDetails.screen.container.jsx
-                ├── UserDetails.screen.jsx
-                └── UserDetails.screen.styles.jsx
+        ├── index.js
+        ├── screens
+        │   ├── show-users
+        │   │   ├── index.js
+        │   │   ├── ShowUsers.screen.container.jsx
+        │   │   ├── ShowUsers.screen.jsx
+        │   │   ├── ShowUsers.screen.styles.jsx
+        │   │   └── views
+        │   │       └── search
+        │   │           ├── elements
+        │   │           │   └── search-field
+        │   │           │       ├── index.js
+        │   │           │       ├── SearchField.element.jsx
+        │   │           │       └── SearchField.element.styles.jsx
+        │   │           ├── index.js
+        │   │           ├── Search.view.container.jsx
+        │   │           ├── Search.view.jsx
+        │   │           └── Search.view.styles.jsx
+        │   └── user-details
+        │       ├── index.js
+        │       ├── UserDetails.screen.container.jsx
+        │       ├── UserDetails.screen.jsx
+        │       └── UserDetails.screen.styles.jsx
+        ├── Users.action-creator.jsx
+        ├── Users.actions.jsx
+        ├── Users.jsx
+        └── Users.reducer.jsx
 
 ```
 
@@ -116,7 +119,7 @@ Gamma
 `index.js` should point to the [[container|Containers]]. If there isn't a [[container|Containers]], it should point to the main file. E.g. `Search.view.jsx`. If there is however a `Search.view.container.jsx`, index.js should point to that instead. Here's an example on how the "pointing" works: 
 
 ```javascript
-export {default} from "./Search.view.container.jsx";
+export {default as Search } from "./Search.view.container.jsx";
 ```
 
 ## Use-cases
