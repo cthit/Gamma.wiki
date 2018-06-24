@@ -3,6 +3,7 @@
 * Theory
   * [[How authentication works within IT]]
 * [[Frontend]]
+  * [[Styleguide Frontend]]
   * [[Design]]
     * [[Card]]
     * [[Gamma Toast]]
