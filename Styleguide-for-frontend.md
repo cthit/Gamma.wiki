@@ -1,4 +1,4 @@
-Make sure you understand [[Containers]], [[Use-cases]], [[Screens]], [[Views]] and [[Elements]] before continuing to read this styleguide. Component is a common name for [[Containers]], [[Use-cases]], [[Screens]], [[Views]] and [[Elements]]. 
+Make sure you understand [[Containers]], [[Use-cases]], [[Screens]], [[Views]] and [[Elements]] before continuing to read this style guide. Component is a common name for [[Containers]], [[Use-cases]], [[Screens]], [[Views]] and [[Elements]]. 
 
 # File names
 * Every file, except `index.js`, should have the `.jsx` file extension. 
