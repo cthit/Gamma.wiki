@@ -157,3 +157,6 @@ If a function isn't intended for outside use (outside the file), then the functi
 # Styled components
 
 Styled components must be used instead of css files. 
+
+#Export
+Every component should export default. Styles is the exception. 
