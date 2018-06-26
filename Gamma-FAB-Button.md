@@ -1,7 +1,7 @@
 `GammaFABButton` has the following props, bold props are required:
 
 * **`onClick`**: This function will be called when the button is pressed.
-* **`children`**: This must be one icon of some sort. @material-ui/icons. 
+* **`icon`**: This must be one icon of some sort. @material-ui/icons. 
 * `disabled`: If true, then you can't press the button.
 * `primary`: Gives the button a primary color scheme.
 * `secondary`: Gives the button a secondary color scheme.
@@ -23,7 +23,7 @@
         console.log("clicked");
       }}
     >
-      <Add />
+      
     </GammaFABButton>
     <GammaFABButton
       onClick={() => {
