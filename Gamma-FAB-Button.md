@@ -5,6 +5,7 @@
 * `disabled`: If true, then you can't press the button.
 * `primary`: Gives the button a primary color scheme.
 * `secondary`: Gives the button a secondary color scheme.
+* `submit`: Enables the type submit.
 
 ## Examples
 
