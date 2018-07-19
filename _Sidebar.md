@@ -54,6 +54,7 @@
   * [[OAuth2]]
   * [[Endpoints]]
     * [[Endpoints Users]]
+    * [[Endpoints Admin]]
     * [[Endpoints Whitelist]]
   * [[Scenarios]]
     * [[Creating an account]]
