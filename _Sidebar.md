@@ -55,6 +55,7 @@
   * [[Endpoints]]
     * [[Endpoints Users]]
     * [[Endpoints Admin]]
+      * [[Endpoints Users]]
     * [[Endpoints Whitelist]]
   * [[Scenarios]]
     * [[Creating an account]]
