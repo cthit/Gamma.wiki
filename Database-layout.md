@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/cthit/Gamma/wiki/Gamma_sql_diagram%20(3).png)
+![](https://i.imgur.com/pjTesQB.png)
