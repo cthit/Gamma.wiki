@@ -38,6 +38,7 @@
   * [[Manually redirecting]]
 * [[Backend]]
   * [[Why Java?]]
+  * [[Code strucuture]]
   * [[Database layout]]
     * [[User]]
     * [[Group]]
