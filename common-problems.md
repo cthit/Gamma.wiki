@@ -1,0 +1,1 @@
+If backend is spooky, remove all cookies
