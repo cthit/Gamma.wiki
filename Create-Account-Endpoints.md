@@ -14,8 +14,9 @@
 | **Success Code**     | **Code:** 202        |
 | **Success Response** | `USER_CREATED`       |
 | **Description**      | Creates a new ITUser, if the provided cid corresponds to the provided Code in the database. |
+
 **Example Request:**
-```
+``` yaml
 {
 "code": "1234",
 "password": "password",
