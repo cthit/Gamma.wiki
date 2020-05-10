@@ -1,4 +1,4 @@
 Gamma was designed to be easy to work with locally, this means there are Docker images to download on dockerhub,
-The backend image can be downloaded using `Docker pull cthit/gamma-backend`, or easier by adding it to a docker-compose.yml file using: `image: cthit/gamma-backend`. The same can be done for the frontend using: `docker pull cthit/gamma-frontend:development`. The frontend uses port 3000 as it's default port, we don't recommend changing this, as webpack acts up.
+The backend image can be downloaded using `docker pull cthit/gamma-backend`, or easier by adding it to a docker-compose.yml file using: `image: cthit/gamma-backend`. The same can be done for the frontend using: `docker pull cthit/gamma-frontend:development`. The frontend uses port 3000 as it's default port, we don't recommend changing this, as webpack acts up.
 
 Below is a template for an example docker-compose.yml file that uses Gamma. A full description can be found at [[docker]] (Haven't been added yet)
