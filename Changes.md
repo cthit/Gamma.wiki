@@ -3,4 +3,4 @@ Here you can make of note of when a change was done to a page, and a brief descr
 | Page                                         | Date     | Edited by | Description                          | 
 |----------------------------------------------|----------|-----------|:-------------------------------------|
 | [[Changes]]                                  | 20-05-10 | gurr1     | Created this page                    | 
-| [[Setting up Gamma locally for development]] | 20-05-10 | gurr      | created the page, made a quick description of how to set it up |
+| [[Setting up Gamma with a local client]]     | 20-05-10 | gurr1      | created the page, made a quick description of how to set it up |
