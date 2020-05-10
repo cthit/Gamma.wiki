@@ -3,6 +3,7 @@
 * Theory
   * [[How authentication works within IT]]
 * [[Secure authentication with Gamma]]
+* [[Setting up gamma with a local client]]
 * [[Frontend]]
 * [[Backend]]
   * [[Why Java?]]
