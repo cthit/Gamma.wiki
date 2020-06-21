@@ -1,0 +1,1 @@
+If you're adding a new endpoint to Gamma, you should also add that endoint to the list of endpoints in the tests folder. These are currently located in the file `EndpointUtils`, if it is an endpoint anyone logged in can access you should add it to `getNormalUserEndpoints`. It it is only an Admin endpoint to `getAuthorizedEndpoints` etc..
