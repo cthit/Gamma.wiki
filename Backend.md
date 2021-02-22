@@ -48,12 +48,10 @@ Generally, when working with any kind of Entity, you would build up a requests n
 Some examples following this method would be:
 * `CreateUserRequest`
 * `UpdateGroupRequest`
-* `DeleteClientRequest`
 
 There are some cases where you would need to differentiate between an admin request and a non-admin request. In that case, you would add "Admin" after the second step like this:
 * `CreateUserAdminRequest`
 * `UpdateGroupAdminRequest`
-* `DeleteClientAdminRequest`
 
 ### Responses
 There will be more responses objects to keep track of than requests. For a given Entity, here's how to build up those names:
