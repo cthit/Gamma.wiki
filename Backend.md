@@ -1,6 +1,8 @@
 The backend is built using [[Java|Why Java?]] and [[Spring]]. We use [[Postgres]] as the database. 
 
-# Folder structures
+# Gamma's Java Style guide
+
+## Folder structure
 
 This is the folder structure for a given part of the domain, e.g. `User` or `Group`. You would replace the general name of `Entity` with a given name.
 
