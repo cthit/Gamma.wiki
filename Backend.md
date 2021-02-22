@@ -14,24 +14,27 @@ There are multiple reasons why Java was chosen. Here are some, in no particular 
 This is the folder structure for a given part of the domain, e.g. `User` or `Group`. You would replace the general name of `Entity` with a given name.
 
 ```
-├─controller
+├──controller
 |   ├── response
 |   |    └── EntityAddedResponse.java
 |   ├── request
 |   |    └── AddEntityRequest.java
 |   ├── EntityController.java
 |   └── EntityAdminController.java
-├─data
+├──data
 |   ├── db
 |   |    ├── Entity.java
 |   |    └── EntityRepository.java
 |   └── dto
 |        └── EntityDTO.java
+├──domain
+|   └── EntityId.java   
 └──service
     ├── exception
     |    └── EntityNotFoundException.java
     ├── EntityFinder.java
     └── EntityService.java
+
 ```
 
 ## Naming conventions
