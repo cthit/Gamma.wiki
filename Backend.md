@@ -27,11 +27,11 @@ This is the folder structure for a given part of the domain, e.g. `User` or `Gro
     └── EntityService.java
 ```
 
-# Naming conventions
+## Naming conventions
 
 If you read the folder structure above, you'll get a general sense of how the naming works, but there are some cases that need some more explanation.
 
-## Requests
+### Requests
 Generally, when working with any kind of Entity, you would build up a requests name with the following blocks:
 * `Create` / `Update` / `Delete`
 * The name of the entity, e.g. `User` or `Group`
@@ -47,7 +47,7 @@ There are some cases where you would need to differentiate between an admin requ
 * `UpdateGroupAdminRequest`
 * `DeleteClientAdminRequest`
 
-## Responses
+### Responses
 There will be more responses objects to keep track of than requests. For a given Entity, here's how to build up those names:
 
 If there's a successful `GET` request, start with either:
@@ -73,6 +73,6 @@ If there wasn't a successful `GET`, **a single one** of these actions is needed 
 Always ended by:
 * `Response`
 
-## Exceptions
+### Exceptions
 Works basically the same as Responses but without the `GET` part.
 
