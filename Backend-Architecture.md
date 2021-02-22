@@ -1,1 +1,0 @@
-The Backend is constructed using a layered principle, 
