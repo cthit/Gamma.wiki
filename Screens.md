@@ -1,1 +1,0 @@
-A [[Use-case|Use-cases]] can have multiple screens. However, only one screen can be active at a time. A screen can contain views and elements. It may not contains other screens. 
