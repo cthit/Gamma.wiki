@@ -1,1 +1,0 @@
-Yarn is a package manager like NPM, but is somewhat fancier. You should only use Yarn when adding a new package, which you can read here: [[Add-new-package]]
