@@ -1,6 +1,6 @@
 # Welcome to the Gamma wiki!
 
-This wiki explains what Gamma is, and also what it isn't. The goal of Gamma is to replace beta-account and account. 
+This wiki explains what Gamma is, and also what it isn't.
 
 ## What Gamma is:
 * Gamma is an authentication application:
