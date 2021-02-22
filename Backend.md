@@ -41,7 +41,7 @@ If you read the folder structure above, you'll get a general sense of how the na
 
 ### Requests
 Generally, when working with any kind of Entity, you would build up a requests name with the following blocks:
-* `Create` / `Update` / `Delete`
+* `Create` / `Update`
 * The name of the entity, e.g. `User` or `Group`
 * `Request`
 
