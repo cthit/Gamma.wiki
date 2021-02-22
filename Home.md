@@ -2,8 +2,6 @@
 
 This wiki explains what Gamma is, and also what it isn't. The goal of Gamma is to replace beta-account and account. 
 
-# This Wiki is not completely updated, anything updated 2019 or later is up to date and should be accurate. However do not trust articles written in 2018. If you want to update something, feel free to do so. But please make a note in [[Changes]].
-
 ## What Gamma is:
 * Gamma is an authentication application:
   * Gamma supports OAuth 2.0 authentication for IT services.
