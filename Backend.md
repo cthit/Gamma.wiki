@@ -73,7 +73,7 @@ If there wasn't a successful `GET`, **a single one** of these actions is needed 
 Always ended by:
 * `Response`
 
-When you're returning a 4** or 5** error, your response class must extend `CustomResponseStatusException`.
+If you're returning an accepted response that doesn't contain any data, such as when you've updated a user you must extend `SuccessResponse`. When you're returning a 4** or 5** error, your response class must extend `ErrorResponse`.
 
 ### Exceptions
 Works basically the same as Responses but without the `GET` part.
