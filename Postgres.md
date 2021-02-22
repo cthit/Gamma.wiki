@@ -1,1 +1,0 @@
-Postgres is the sql database that we use in Gamma.
