@@ -19,5 +19,3 @@
   * [[Postgres]]
   * [[JPA]]
   * [[OAuth2]]
-  * [[Security]]
-* [[Docker]]
