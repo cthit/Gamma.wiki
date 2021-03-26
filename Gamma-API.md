@@ -156,7 +156,7 @@ Please note that admins and services with an api-key can access what under **Adm
 
 ## User approval
 
-**Signed in **
+**Signed in**
 
 | Method | URL                          | Controller                    | Description                                          |
 |--------|------------------------------|-------------------------------|------------------------------------------------------|
