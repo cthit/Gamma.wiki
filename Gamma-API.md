@@ -4,73 +4,9 @@ The easiest and most up-to-date way to get information about the API is to find 
 
 Please note that admins and services with an api-key can access what under **Admin**.
 
-## User
-
-### Non signed in
-| Method | URL             | Controller            | Description           |
-|--------|-----------------|-----------------------|-----------------------|
-| `POST` | `/users/create` | `UserController.java` | New account with code |
-
-### Signed in
-
-| Method | URL                    | Controller                    | Description                          |
-|--------|------------------------|-------------------------------|--------------------------------------|
-| `GET`  | `/users/minified`      | `MinifiedUserController.java` | Get all users with less information  |
-| `GET`  | `/users/minified/{id}` | `MinifiedUserController.java` | Get specific user with groups        |
-| `GET`  | `/users/{id}/avatar`   | `UserController.java`         | Redirects to avatar URL for user     |
-| `GET`  | `/users/me`            | `MeController.java`           | Get information about signed in user |
-| `PUT`  | `/users/me`            | `MeController.java`           | Edit signed in user                  |
-
-### Admin
-
-| Method   | URL                                 | Controller                 | Description                                     |
-|----------|-------------------------------------|----------------------------|-------------------------------------------------|
-| `GET`    | `/admin/users`                      | `AdminUserController.java` | Get more information than minified of all users |
-| `GET`    | `/admin/users/{id}`                 | `AdminUserController.java` | Get all information about specific user         |
-| `PUT`    | `/admin/users/{id}`                 | `AdminUserController.java` | Edit specific user                              |
-| `DELETE` | `/admin/users/{id}`                 | `AdminUserController.java` | Delete specific user                            |
-| `PUT`    | `/admin/users/{id}/change_password` | `AdminUserController.java` | Change password for a user                      |
-
-## Supergroup
-
-### Signed in
-
-| Method | URL                        | Controller                  | Description                                      |
-|--------|----------------------------|-----------------------------|--------------------------------------------------|
-| `GET`  | `/superGroups`             | `SuperGroupController.java` | Get all supergroups                              |
-| `GET`  | `/superGroups/{id}`        | `SuperGroupController.java` | Get specific super group with sub groups         |
-
-### Admin 
-
-| Method   | URL                       | Controller                       | Description         |
-|----------|---------------------------|----------------------------------|---------------------|
-| `post`   | `/admin/superGroups`      | `SuperGroupAdminController.java` | Add new supergroup  |
-| `put`    | `/admin/superGroups/{id}` | `SuperGroupAdminController.java` | Update a supergroup |
-| `delete` | `/admin/superGroups/{id}` | `SuperGroupAdminController.java` | Delete a supergroup |
-
-## Group
-
-### Signed in
-
-| Method | URL                     | Controller                     | Description                                   |
-|--------|-------------------------|--------------------------------|-----------------------------------------------|
-| `GET`  | `/groups/{id}`          | `GroupController.java`         | Get group with members                        |
-| `GET`  | `/groups/minified`      | `GroupMinifiedController.java` | Get all groups                                |
-
-
-### Admin 
-
-| Method | URL                    | Controller                  | Description                             |
-|--------|------------------------|-----------------------------|-----------------------------------------|
-| `GET`  | `/admin/groups`        | `GroupAdminController.java` | Get all groups with users               |
-| `GET`  | `/admin/groups/active` | `GroupAdminController.java` | Get all groups that's active with users |
-| `POST`  | `/admin/groups` | `GroupAdminController.java` | Add new group |
-| `PUT`  | `/admin/groups/{id}` | `GroupAdminController.java` | Edit group |
-| `DELETE`  | `/admin/groups/{id}` | `GroupAdminController.java` | Delete group |
-
 ## Activation code
 
-### Admin
+**Admin**
 
 | Method   | URL                             | Controller                           | Description                              |
 |----------|---------------------------------|--------------------------------------|------------------------------------------|
@@ -79,7 +15,7 @@ Please note that admins and services with an api-key can access what under **Adm
 
 ## Api key
 
-### Admin
+**Admin**
 
 | Method   | URL                    | Controller                   | Description                          |
 |----------|------------------------|------------------------------|--------------------------------------|
@@ -88,7 +24,7 @@ Please note that admins and services with an api-key can access what under **Adm
 
 ## Authority
 
-### Admin
+**Admin**
 
 | Method   | URL                | Request params                                 | Controller                      | Description         |
 |----------|--------------------|------------------------------------------------|---------------------------------|---------------------|
@@ -98,7 +34,7 @@ Please note that admins and services with an api-key can access what under **Adm
 
 ## Authority level
 
-### Admin
+**Admin**
 
 | Method   | URL                   | Controller                           | Description                                             |
 |----------|-----------------------|--------------------------------------|---------------------------------------------------------|
@@ -109,7 +45,7 @@ Please note that admins and services with an api-key can access what under **Adm
 
 ## Client
 
-### Admin
+**Admin**
 
 | Method   | URL                         | Controller                   | Description               |
 |----------|-----------------------------|------------------------------|---------------------------|
@@ -118,9 +54,28 @@ Please note that admins and services with an api-key can access what under **Adm
 | `PUT`    | `/admin/clients/{clientId}` | `ClientAdminController.java` | Edit client by clientId   |
 | `DELETE` | `/admin/clients/{clientId}` | `ClientAdminController.java` | Delete client by clientId |
 
+## Group
+
+**Signed in**
+
+| Method | URL                     | Controller                     | Description                                   |
+|--------|-------------------------|--------------------------------|-----------------------------------------------|
+| `GET`  | `/groups/{id}`          | `GroupController.java`         | Get group with members                        |
+| `GET`  | `/groups/minified`      | `GroupMinifiedController.java` | Get all groups                                |
+
+**Admin** 
+
+| Method | URL                    | Controller                  | Description                             |
+|--------|------------------------|-----------------------------|-----------------------------------------|
+| `GET`  | `/admin/groups`        | `GroupAdminController.java` | Get all groups with users               |
+| `GET`  | `/admin/groups/active` | `GroupAdminController.java` | Get all groups that's active with users |
+| `POST`  | `/admin/groups` | `GroupAdminController.java` | Add new group |
+| `PUT`  | `/admin/groups/{id}` | `GroupAdminController.java` | Edit group |
+| `DELETE`  | `/admin/groups/{id}` | `GroupAdminController.java` | Delete group |
+
 ## Membership
 
-### Admin
+**Admin**
 
 | Method   | URL                               | Request params     | Controller                       | Description                     |
 |----------|-----------------------------------|--------------------|----------------------------------|---------------------------------|
@@ -130,7 +85,7 @@ Please note that admins and services with an api-key can access what under **Adm
 
 ## Password reset
 
-### Non signed in
+**Non signed in**
 
 | Method | URL                            | Controller                         | Description                  |
 |--------|--------------------------------|------------------------------------|------------------------------|
@@ -139,14 +94,13 @@ Please note that admins and services with an api-key can access what under **Adm
 
 ## Post
 
-### Signed in
+**Signed in**
 
 | Method | URL             | Controller            | Description          |
 |--------|-----------------|-----------------------|----------------------|
 | `GET`  | `/groups/posts` | `PostController.java` | Get post information |
 
-
-### Admin
+**Admin**
 
 | Method   | URL                              | Controller                 | Description                                     |
 |----------|----------------------------------|----------------------------|-------------------------------------------------|
@@ -155,9 +109,54 @@ Please note that admins and services with an api-key can access what under **Adm
 | `DELETE` | `/admin/groups/posts/{id}`       | `PostAdminController.java` | Delete group post                               |
 | `GET`    | `/admin/groups/posts/{id}/usage` | `PostAdminController.java` | Get which groups are using the given group post |
 
+## Supergroup
+
+**Signed in**
+
+| Method | URL                        | Controller                  | Description                                      |
+|--------|----------------------------|-----------------------------|--------------------------------------------------|
+| `GET`  | `/superGroups`             | `SuperGroupController.java` | Get all supergroups                              |
+| `GET`  | `/superGroups/{id}`        | `SuperGroupController.java` | Get specific super group with sub groups         |
+
+**Admin** 
+
+| Method   | URL                       | Controller                       | Description         |
+|----------|---------------------------|----------------------------------|---------------------|
+| `post`   | `/admin/superGroups`      | `SuperGroupAdminController.java` | Add new supergroup  |
+| `put`    | `/admin/superGroups/{id}` | `SuperGroupAdminController.java` | Update a supergroup |
+| `delete` | `/admin/superGroups/{id}` | `SuperGroupAdminController.java` | Delete a supergroup |
+
+## User
+
+**Non signed in**
+
+| Method | URL             | Controller            | Description           |
+|--------|-----------------|-----------------------|-----------------------|
+| `POST` | `/users/create` | `UserController.java` | New account with code |
+
+**Signed in**
+
+| Method | URL                    | Controller                    | Description                          |
+|--------|------------------------|-------------------------------|--------------------------------------|
+| `GET`  | `/users/minified`      | `MinifiedUserController.java` | Get all users with less information  |
+| `GET`  | `/users/minified/{id}` | `MinifiedUserController.java` | Get specific user with groups        |
+| `GET`  | `/users/{id}/avatar`   | `UserController.java`         | Redirects to avatar URL for user     |
+| `GET`  | `/users/me`            | `MeController.java`           | Get information about signed in user |
+| `PUT`  | `/users/me`            | `MeController.java`           | Edit signed in user                  |
+
+**Admin**
+
+| Method   | URL                                 | Controller                 | Description                                     |
+|----------|-------------------------------------|----------------------------|-------------------------------------------------|
+| `GET`    | `/admin/users`                      | `AdminUserController.java` | Get more information than minified of all users |
+| `GET`    | `/admin/users/{id}`                 | `AdminUserController.java` | Get all information about specific user         |
+| `PUT`    | `/admin/users/{id}`                 | `AdminUserController.java` | Edit specific user                              |
+| `DELETE` | `/admin/users/{id}`                 | `AdminUserController.java` | Delete specific user                            |
+| `PUT`    | `/admin/users/{id}/change_password` | `AdminUserController.java` | Change password for a user                      |
+
 ## User approval
 
-### Signed in 
+**Signed in **
 
 | Method | URL                          | Controller                    | Description                                          |
 |--------|------------------------------|-------------------------------|------------------------------------------------------|
@@ -165,7 +164,7 @@ Please note that admins and services with an api-key can access what under **Adm
 | `GET`  | `/users/approval/{clientId}` | `UserApprovalController.java` | Remove the approval for the given client             |
 
 
-### Admin
+**Admin**
 
 | Method | URL                                | Controller                         | Description                                      |
 |--------|------------------------------------|------------------------------------|--------------------------------------------------|
@@ -173,7 +172,7 @@ Please note that admins and services with an api-key can access what under **Adm
 
 ## User gdpr training
 
-### Admin
+**Admin**
 
 | Method | URL                    | Controller                     | Description                                                  |
 |--------|------------------------|--------------------------------|--------------------------------------------------------------|
@@ -182,13 +181,13 @@ Please note that admins and services with an api-key can access what under **Adm
 
 ## Whitelist
 
-### Non signed in
+**Non signed in**
 
 | Method | URL                       | Controller                 | Description                                                               |
 |--------|---------------------------|----------------------------|---------------------------------------------------------------------------|
 | `POST` | `/whitelist/activate_cid` | `WhitelistController.java` | Tries to activate a cid that has been granted access to create an account |
 
-### Admin
+**Admin**
 
 | Method   | URL                            | Controller                      | Description                          |
 |----------|--------------------------------|---------------------------------|--------------------------------------|
