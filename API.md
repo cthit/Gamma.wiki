@@ -136,13 +136,13 @@ Please note that admins and services with an api-key can access what under **Adm
 
 **Signed in**
 
-| Method | URL                    | Controller                    | Description                          |
-|--------|------------------------|-------------------------------|--------------------------------------|
-| `GET`  | `/users/minified`      | `UserMinifiedController.java` | Get all users with less information  |
-| `GET`  | `/users/minified/{id}` | `UserMinifiedController.java` | Get specific user with groups        |
-| `GET`  | `/users/{id}/avatar`   | `UserController.java`         | Redirects to avatar URL for user     |
-| `GET`  | `/users/me`            | `MeController.java`           | Get information about signed in user |
-| `PUT`  | `/users/me`            | `MeController.java`           | Edit signed in user                  |
+| Method | URL                  | Controller                    | Description                                              |
+|--------|----------------------|-------------------------------|----------------------------------------------------------|
+| `GET`  | `/users`             | `UserMinifiedController.java` | Get all users with restricted information                |
+| `GET`  | `/users/{id}`        | `UserMinifiedController.java` | Get specific user with restricted information and groups |
+| `GET`  | `/users/{id}/avatar` | `UserController.java`         | Redirects to avatar URL for user                         |
+| `GET`  | `/users/me`          | `MeController.java`           | Get information about signed in user                     |
+| `PUT`  | `/users/me`          | `MeController.java`           | Edit signed in user                                      |
 
 **Admin**
 
