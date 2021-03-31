@@ -7,6 +7,7 @@
 * [[Frontend]]
 * [[Backend]]
   * [[API]]
+  * [[Security]]
   * [[Spring]]
     * [[Entity]]
     * [[Repository]]
