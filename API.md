@@ -60,20 +60,26 @@ Please note that admins and services with an api-key can access what under **Adm
 
 | Method | URL                     | Controller                     | Description                                   |
 |--------|-------------------------|--------------------------------|-----------------------------------------------|
-| `GET`  | `/groups/{id}`          | `GroupController.java`         | Get group with members                        |
+| `GET`  | `/groups/{id}`          | `GroupController.java`         | Get group                                     |
 | `GET`  | `/groups/minified`      | `GroupMinifiedController.java` | Get all groups                                |
 
 **Admin** 
 
 | Method | URL                    | Controller                  | Description                             |
 |--------|------------------------|-----------------------------|-----------------------------------------|
-| `GET`  | `/admin/groups`        | `GroupAdminController.java` | Get all groups with users               |
-| `GET`  | `/admin/groups/active` | `GroupAdminController.java` | Get all groups that's active with users |
+| `GET`  | `/admin/groups`        | `GroupAdminController.java` | Get all groups                          |
+| `GET`  | `/admin/groups/active` | `GroupAdminController.java` | Get all groups that's active            |
 | `POST`  | `/admin/groups` | `GroupAdminController.java` | Add new group |
 | `PUT`  | `/admin/groups/{id}` | `GroupAdminController.java` | Edit group |
 | `DELETE`  | `/admin/groups/{id}` | `GroupAdminController.java` | Delete group |
 
 ## Membership
+
+**Signed-in**
+
+| Method | URL                         | Controller                  | Description            |
+|--------|-----------------------------|-----------------------------|------------------------|
+| `GET`  | `/groups/{groupId}/members` | `MembershipController.java` | Get members of a group |
 
 **Admin**
 
