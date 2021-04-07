@@ -118,11 +118,12 @@ Please note that admins and services with an api-key can access what under **Adm
 ## Supergroup
 
 **Signed in**
+| Method | URL                           | Controller                  | Description                   |
+|--------|-------------------------------|-----------------------------|-------------------------------|
+| `GET`  | `/superGroups`                | `SuperGroupController.java` | Get all supergroups           |
+| `GET`  | `/superGroups/{id}`           | `SuperGroupController.java` | Get specific super group      |
+| `GET`  | `/superGroups/{id}/subgroups` | `SuperGroupController.java` | Get subgroups of a supergroup |
 
-| Method | URL                        | Controller                  | Description                                      |
-|--------|----------------------------|-----------------------------|--------------------------------------------------|
-| `GET`  | `/superGroups`             | `SuperGroupController.java` | Get all supergroups                              |
-| `GET`  | `/superGroups/{id}`        | `SuperGroupController.java` | Get specific super group with sub groups         |
 
 **Admin** 
 
