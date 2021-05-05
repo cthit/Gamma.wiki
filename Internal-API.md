@@ -1,10 +1,4 @@
-# `/api/v1`
-
-**Please note that you'll need** `/api/v1` **before each URI**! So for example `GET /api/v1/groups` 
-
-The easiest and most up-to-date way to get information about the API is to find the method that's called inside the controller for the request you want to make. There you can see what the request body will be if necessary as well as see how the return is designed.
-
-Please note that admins and services with an api-key can access what under **Admin**.
+This is the internal API that is only accessible from the gamma client. Check [[API]] otherwise.
 
 ## Activation code
 
