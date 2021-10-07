@@ -1,0 +1,1 @@
+Client and ApiKey don't have an exposed version in their domain since the only thing that can be changed there are the secret and token respectively.
