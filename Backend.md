@@ -6,3 +6,7 @@ There are multiple reasons why Java was chosen. Here are some, in no particular 
 * IT students learn Java in their first year, which makes it easier for new digIT to work with such an important application as Gamma. They don't have the hurdle of learning a new language AND a massive framework at the same time. 
 * Spring is an excellent framework, which fitted the requirements of Gamma quite well. The question that some have though is why not use Kotlin? See the last point. 
 * digIT '18, who created v1.0 of Gamma, felt comfortable with Java at the time. They felt they didn't want to focus on learning a new language. They wanted to develop Gamma as fast as possible since the last two account solutions were in dire of a replacement. Instability and incompatibility were often the keywords used when describing the last two account solutions. 
+
+# Repository 
+
+* All repositories only have RuntimeException. It is expected that the data supplied are valid. 
