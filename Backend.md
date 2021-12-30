@@ -7,4 +7,6 @@ There are multiple reasons why Java was chosen. Here are some, in no particular 
 * Spring is an excellent framework, which fitted the requirements of Gamma quite well. The question that some have though is why not use Kotlin? See the last point. 
 * digIT '18, who created v1.0 of Gamma, felt comfortable with Java at the time. They felt they didn't want to focus on learning a new language. They wanted to develop Gamma as fast as possible since the last two account solutions were in dire of a replacement. Instability and incompatibility were often the keywords used when describing the last two account solutions. 
 
-# Repository 
+# Exceptions 
+* RuntimeException if it's something that you should not be wrong with. For example, a supergroup for a group.
+* Exception if it's something a user has provided that can be wrong. For example, a name for a group that is already used. 
