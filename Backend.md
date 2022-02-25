@@ -22,3 +22,20 @@ Some entities, such as users or groups, have a `version`.
 This is to make sure that a stale object cannot be used when updating. 
 If two separate users have opened a given group, and one of them updates the name for example.
 Then, when the other user tries to update say the group type, a `StaleDomainObjectException` will be thrown, indicating that the user needs to get the updated group before updating the group type. 
+
+# Authentication
+There are five different ways of authenticating. 
+
+* `UsernamePasswordAuthenticationToken`
+
+Set when a user is authenticating with cid and password. The principal that follows is an `InternalPrincipal`. This is used for interacting with the frontend.
+* `JwtAuthenticationToken`
+
+Set when a user is authenticating with a client by OAuth2. The principal that follows is an `ExternalPrincipal`. 
+* `ApiAuthenticationToken`
+
+Set when a service is using the API. The principal is either `ApiPrincipal` or `ClientApiPrincipal` if the `ApiKey` is connected to a `Client`.
+* `BootstrapAuthentication`
+
+When bootstrap is run, this authentication is set. 
+ 
